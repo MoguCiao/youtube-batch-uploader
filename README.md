@@ -4,6 +4,37 @@ A lightweight, local-first video workspace for creators and marketing teams. Rev
 
 **Public showcase:** the app starts in Demo mode with synthetic example files. Demo does not contact Google, access a channel, or upload a video. To use real uploads, switch to Live and bring your own authorized Google Cloud project.
 
+## Dashboard walkthrough / 看板使用图示
+
+All screenshots below are from the real standalone dashboard running in **Demo mode**, using synthetic filenames and simulated receipts. No real channel, video, credential, or private business data appears in the images.
+
+### 1. Connect a channel and import a folder
+
+![Dashboard overview showing Demo and Live modes, channel connection and folder import](docs/images/dashboard-demo.jpg)
+
+**Demo:** no credentials are needed. Explore the sample queue and simulate an upload.  
+**Live:** choose **Live**, open **OAuth configuration**, save your own Web OAuth Client ID, then connect and verify your channel. Select a folder or multiple videos.
+
+中文：先切换 Live，填写自己的 OAuth Client ID 并授权指定频道，再选择整个素材文件夹。Demo 模式仅用于安全体验，不发起真实上传。
+
+### 2. Review each video's metadata and visibility
+
+![Upload queue with individual title and description editors, visibility, audience designation and synthetic-content disclosure](docs/images/metadata-queue.jpg)
+
+- The uploader generates a distinct title and a matching description from each filename's theme; click **⟳** for another pair or edit each field directly.
+- Choose Unlisted or Private, select made-for-kids and AI disclosure settings based on the actual videos, and confirm the batch.
+- Click **Start batch upload** in Live. Keep the tab open; pause between files if necessary.
+
+中文：每条视频自动生成不同的英文标题和描述，可逐条编辑或点击 ⟳ 换一组。确认可见性、儿童内容和合成内容披露后，再开始批量上传。
+
+### 3. Collect the video links and receipts
+
+![Simulated upload receipts and export controls with only sample data](docs/images/upload-history-demo.jpg)
+
+After a verified Live upload, the history shows the file, actual title, channel ID, visibility, status and video link. Copy the links or export CSV; use History JSON to transfer recent receipt records between browser profiles. The screenshot is a **simulated** run, so it deliberately contains no actual YouTube video URLs.
+
+中文：上传成功后自动汇总视频链接，支持复制、CSV 导出及历史 JSON 跨设备转移。结果不确定时请先在 YouTube Studio 核实，不要直接重复上传。
+
 ## Features
 
 - Pick a folder or multi-select individual videos. Common video formats are recognized; other files and duplicate byte content are skipped.
